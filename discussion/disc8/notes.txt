@@ -1,0 +1,11 @@
+Quiz on producer/consumer
+
+Producer:
+- Checks while buffer is full
+- if yes waits for empty signal
+- Else increments and signals fill
+
+Consumer
+- Checks while buffer is empty
+- if yes waits for fill signal
+- Else consumes and signals empty

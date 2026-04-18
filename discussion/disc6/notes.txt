@@ -1,0 +1,8 @@
+Threads & Locks
+Steps:
+1. Run given code in race.c available under DEMOS in Module 7
+-- add -lpthread flag to the gcc command to explicitly link pthread library
+-- run the code multiple times to see check how the ouptut changes each time
+2. Write down the exec order
+3. Find out the critical section
+4. Add lock to the critical sssection using mutex

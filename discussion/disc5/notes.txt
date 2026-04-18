@@ -1,0 +1,5 @@
+10/10/24
+
+Segmentation and Paging
+(NOTES in Notebook)
+

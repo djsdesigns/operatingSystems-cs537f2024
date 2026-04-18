@@ -1,0 +1,17 @@
+TODO:
+Sequentially run the three code examples:
+    1. badcv1.c 
+    2. badcv2.c 
+    3. goodcv.c 
+Each file includes brief notes within code
+
+badcv1.c: run code multiple times to observe cases where code hangs,
+causing the waiter thread to wait indefinitely
+
+badcv2.c: The code includes delays specifically introduced to
+simulate the waiter waiting forever. If the issue doesn't appear,
+try rerunning the code.
+
+goodcv.c: this example shows the correct implementation. Run it a
+few times to observe different possible outcomes under proper
+synchronization

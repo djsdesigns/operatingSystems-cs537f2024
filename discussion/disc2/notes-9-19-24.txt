@@ -1,0 +1,85 @@
+Homework 2
+- Building own unique shell
+- Easy but a lot to do... start early
+
+    Commands to implement
+    1. cat
+    2. tail
+    3. uniq
+
+    Example
+    file1.txt:
+    sample line 1
+    sample line 1
+    sample line 1
+    file2.txt:
+    sample line 2
+    sample line 2
+    sample line 2
+
+    cat file1.txt
+    sample line 1
+    ~
+    ~
+
+    cat file1.txt file2.txt
+    sample line 1
+    ~
+    ~
+    sample line 2
+    ~
+    ~
+
+    tail_example.txt:
+    tail example 1
+    ~
+    ~
+    ~
+    ~
+    ~
+    tail example 2
+    ~
+    ~
+
+    tail tail_example.txt -n 5
+    tail example 1
+    tail example 1
+    tail example 2
+    tail example 2
+    tail example 2
+
+    uniq tail_example.txt -c > output.txt
+    6 tail example 1
+    3 tail example 2
+
+    (in ours will write \> or ">" for output.txt)
+
+Create a seperate program for each command
+-> given makefile and textfiles for testing
+
+====================================================
+====================================================
+Disc Prompt:
+execvp example
+
+In the main program fork a child process then run the follwing in that process
+
+char *args[] = {"uniq", filename, NULL};
+execvp(args[0], args);
+OR,
+char *args[] = {"uniq", "-c", filename, NULL};
+execvp(args[0], args);
+
+In the HW, you have to implement their own uniq.c and specify the executable file here.
+
+====================================================
+
+Scheduling Example: Use FIFO, SJF, STCF, RR
+Order processes run, gantt chart, calc turnaround time and response time for each process
+
+Process Arrival_time    Runtime
+P1      0               8
+P2      1               4
+P3      2               9
+P4      3               5
+P5      5               2
